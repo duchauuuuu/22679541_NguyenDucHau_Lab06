@@ -1,0 +1,19 @@
+<% if (locals.success && success.length > 0) { %>
+  <% success.forEach(function(message) { %>
+    <div class="alert alert-notify-success alert-dismissible fade show d-flex align-items-center gap-2" role="alert">
+      <span class="notify-icon-success"><i class="bi bi-patch-check-fill"></i></span>
+      <span><%= message %></span>
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+  <% }); %>
+<% } %>
+
+<% if (locals.error && error.length > 0) { %>
+  <% error.forEach(function(message) { %>
+    <div class="alert alert-notify-error alert-dismissible fade show d-flex align-items-center gap-2" role="alert">
+      <span class="notify-icon-error"><i class="bi bi-x-octagon-fill"></i></span>
+      <span><%= message %></span>
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+  <% }); %>
+<% } %>
